@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/beat-saber-modding-group/BSIPA-MetadataFileSchema/master/Schema.json",
+  "id": "RememberJumpDistance",
+  "name": "RememberJumpDistance",
+  "author": "404E",
+  "version": "0.1.0",
+  "description": "Adds per-map remembered quick controls for note jump distance on the level detail page.",
+  "gameVersion": "1.40.8",
+  "dependsOn": {
+    "BSIPA": "^4.3.0",
+    "SiraUtil": "^3.1.0",
+    "BeatSaberMarkupLanguage": "^1.12.0"
+  }
+}

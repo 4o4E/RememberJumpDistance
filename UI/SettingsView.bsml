@@ -1,0 +1,5 @@
+<vertical child-expand-width='true' child-expand-height='false' pad='4' spacing='2'>
+  <text text='RememberJumpDistance' align='Center' font-size='5'/>
+  <text text='插件已加载。按钮会显示在谱面详情页开始游戏按钮下方靠右的位置。' align='Center' font-size='3.4' word-wrapping='true'/>
+  <text text='每个谱面和难度会单独记住所选跳跃距离。' align='Center' font-size='3.2' word-wrapping='true'/>
+</vertical>

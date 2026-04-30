@@ -1,0 +1,7 @@
+<horizontal id='root' anchor-min-x='1' anchor-max-x='1' anchor-pos-x='-7' anchor-pos-y='-39' preferred-width='58' horizontal-fit='PreferredSize' vertical-fit='PreferredSize' child-expand-width='false' child-expand-height='false' child-control-width='true' child-control-height='true' spacing='0.4'>
+  <button id='nearButton' text='近' on-click='SelectNear' preferred-width='10.5' preferred-height='7' font-size='2.3' all-uppercase='false'/>
+  <button id='nearerButton' text='较近' on-click='SelectNearer' preferred-width='10.5' preferred-height='7' font-size='2.3' all-uppercase='false'/>
+  <button id='defaultButton' text='默认' on-click='SelectDefault' preferred-width='10.5' preferred-height='7' font-size='2.3' all-uppercase='false'/>
+  <button id='fartherButton' text='较远' on-click='SelectFarther' preferred-width='10.5' preferred-height='7' font-size='2.3' all-uppercase='false'/>
+  <button id='farButton' text='远' on-click='SelectFar' preferred-width='10.5' preferred-height='7' font-size='2.3' all-uppercase='false'/>
+</horizontal>

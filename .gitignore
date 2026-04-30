@@ -1,0 +1,24 @@
+local.props
+
+# Build outputs
+bin/
+obj/
+
+# Local tools
+.tools/
+
+# IDE/editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs and crash dumps
+*.log
+*.dmp
+
+# OS metadata
+Thumbs.db
+Desktop.ini
